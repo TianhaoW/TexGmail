@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "TeX for Gmail",
+  "version": "1.0.0",
+  "description": "Renders LaTeX math expressions in Gmail emails using KaTeX.",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://mail.google.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["katex.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["fonts/*"],
+      "matches": ["https://mail.google.com/*"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "TeX for Gmail"
+  }
+}

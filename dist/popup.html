@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TeX for Gmail</title>
+</head>
+<body>
+  <div class="container">
+    <h1>TeX for Gmail</h1>
+
+    <div class="toggle-row">
+      <div class="toggle-info">
+        <span class="toggle-label">Enable rendering</span>
+        <span class="toggle-desc">Render LaTeX in received emails</span>
+      </div>
+      <label class="switch">
+        <input type="checkbox" id="toggle-enabled" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <hr>
+
+    <div class="section-title">Compose</div>
+
+    <div class="compose-hint">
+      Open a compose window and click the
+      <span class="inline-badge">Preview</span> button in the toolbar
+      to see a live Markdown + LaTeX preview as you type.
+    </div>
+
+    <hr>
+
+    <div class="info">
+      <p class="info-title">Supported delimiters</p>
+      <table>
+        <tr><td><code>$...$</code></td><td>inline math</td></tr>
+        <tr><td><code>$$...$$</code></td><td>display math</td></tr>
+        <tr><td><code>\(...\)</code></td><td>inline math</td></tr>
+        <tr><td><code>\[...\]</code></td><td>display math</td></tr>
+      </table>
+      <p class="info-title" style="margin-top:10px">Markdown (in preview)</p>
+      <table>
+        <tr><td><code>**bold**</code></td><td>bold</td></tr>
+        <tr><td><code>*italic*</code></td><td>italic</td></tr>
+        <tr><td><code># Heading</code></td><td>headings</td></tr>
+        <tr><td><code>- item</code></td><td>lists</td></tr>
+        <tr><td><code>`code`</code></td><td>inline code</td></tr>
+        <tr><td><code>```...```</code></td><td>code block</td></tr>
+      </table>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
